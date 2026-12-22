@@ -29,10 +29,18 @@ Pick Arthur or Ana and live one day at a time: a morning run, then work, groceri
 </table>
 <p align="center"><sub>Left: concept art. Right: 3D scene from the project, still in development.</sub></p>
 
+## Who is making it
+
+Hi, I'm **Lucas**, a teacher from Brazil. **I don't know how to code**, but I want to make this game anyway.
+
+Today, most of the art and code is made with AI, under my direction: I decide what the game will be. I want to bring in artists and programmers to build it with me, and anything made with AI will always be disclosed.
+
+**If you like the idea and want to be part of the team, you are welcome**, whether you are experienced or just starting out.
+
 ## Join us
 
-We are looking for people in **pixel art and animation, low-poly 3D, Unity/C# programming, 80s-style electronic music, sound, and playtesting**.
+I'm looking for people in **pixel art and animation, low-poly 3D, Unity/C# programming, 80s-style electronic music, sound, and playtesting**.
 
-Fill in the [**form**](../../issues/new?template=quero-participar.yml), in English or Portuguese. Lucas reads every message. If it's a match, you agree on the task, credit and terms before starting. The source code is private, and access is granted person by person.
+Fill in the [**form**](../../issues/new?template=quero-participar.yml), in English or Portuguese. I read every message. If it's a match, we agree on the task, credit and terms before starting. The source code is private, and access is granted person by person.
 
-<sub>Some of the art and code is made with the help of AI, under Lucas's direction. © 2026 Lucas Carvalho. All rights reserved.</sub>
+<sub>© 2026 Lucas Carvalho. All rights reserved.</sub>

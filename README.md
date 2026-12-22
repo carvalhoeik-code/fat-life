@@ -12,6 +12,7 @@ Corra pelas ruas de uma cidade inspirada em Curitiba, pague as contas e cuide da
 <a href="../../issues/new?template=quero-participar.yml"><b>🏃 Quero participar</b></a>
  · <a href="#o-jogo">O jogo</a>
  · <a href="#como-está-hoje">Como está hoje</a>
+ · <a href="#quem-faz">Quem faz</a>
  · <a href="#como-participar">Como participar</a>
 </p>
 
@@ -50,11 +51,19 @@ Você escolhe Arthur ou Ana e vive um dia por vez. De manhã, tênis no pé. Dep
 - 🔨 **Fazendo agora:** Jardim Botânico em 3D, visual novo da casa e minigames do restaurante
 - 🗺️ **Primeira demo:** três trajetos: Santa Felicidade, Centro Cívico e Jardim Botânico
 
+## Quem faz
+
+Oi, eu sou o **Lucas**, professor. **Eu não sei programar**, mas quero criar este jogo mesmo assim.
+
+Hoje, a maior parte da arte e da programação é feita com inteligência artificial, sob minha direção: sou eu que decido como o jogo vai ser. Quero trazer artistas e programadores para construir o jogo comigo, e o que for feito com IA será sempre informado.
+
+**Se você gostou da ideia e quer fazer parte da equipe, é bem-vindo**, com experiência ou começando agora.
+
 ## Como participar
 
 <img align="right" width="200" src="imagens/arthur.gif" alt="Arthur esperando">
 
-Procuramos gente que goste da ideia e queira construir junto:
+Procuro gente que goste da ideia e queira construir junto:
 
 - **Pixel art e animação** de personagens
 - **Cenários 3D** em estilo low poly
@@ -65,13 +74,9 @@ Procuramos gente que goste da ideia e queira construir junto:
 **Funciona assim:**
 
 1. Preencha o formulário [**Quero participar**](../../issues/new?template=quero-participar.yml).
-2. O Lucas lê cada mensagem e responde por lá.
-3. Se combinar, vocês acertam a tarefa, o crédito e as condições antes de começar.
+2. Eu leio cada mensagem e respondo por lá.
+3. Se combinar, acertamos a tarefa, o crédito e as condições antes de começar.
 
 O código do jogo é fechado, e o acesso é liberado pessoa por pessoa. Só quer acompanhar? Clique em **Watch** ou deixe uma ⭐ no alto da página.
-
-## Quem faz
-
-Fat Life é criado por **Lucas**, professor brasileiro fazendo seu primeiro jogo. Parte da arte e da programação é produzida com ajuda de inteligência artificial, sob direção dele.
 
 <sub>© 2026 Lucas Carvalho. Todos os direitos reservados. As imagens e os textos desta página não podem ser reutilizados sem autorização.</sub>
