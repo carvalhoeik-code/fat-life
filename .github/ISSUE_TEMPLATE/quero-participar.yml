@@ -1,0 +1,55 @@
+name: "🏃 Quero participar / I want to join"
+description: Conte quem você é e como gostaria de ajudar no Fat Life.
+title: "[Participar] "
+labels: ["quero participar"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Que bom ter você aqui! O Lucas lê todas as mensagens e responde por esta página.
+        **Atenção: tudo o que você escrever aqui é público.** Não coloque telefone, endereço nem documentos.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Em que área você quer ajudar? / Area
+      multiple: true
+      options:
+        - Pixel art / animação
+        - Cenários 3D
+        - Programação (Unity / C#)
+        - Música
+        - Efeitos sonoros
+        - Teste do jogo
+        - Tradução
+        - Outra
+    validations:
+      required: true
+  - type: textarea
+    id: sobre
+    attributes:
+      label: Quem é você e o que já fez? / About you
+      description: Pode ser curto. Quem está começando também é bem-vindo.
+    validations:
+      required: true
+  - type: input
+    id: portfolio
+    attributes:
+      label: Link do portfólio ou de algum trabalho / Portfolio
+      placeholder: https://
+  - type: dropdown
+    id: tempo
+    attributes:
+      label: Quanto tempo você tem por semana? / Time per week
+      options:
+        - Até 2 horas
+        - De 2 a 5 horas
+        - De 5 a 10 horas
+        - Mais de 10 horas
+    validations:
+      required: true
+  - type: textarea
+    id: motivo
+    attributes:
+      label: O que chamou sua atenção no Fat Life? / Why Fat Life?
+    validations:
+      required: true
